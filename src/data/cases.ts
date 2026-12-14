@@ -381,22 +381,23 @@ export const cases: Case[] = [
     category: "iPhone Game",
     client: "Personal project",
     title: "ASCII RUN: Last Byte",
-    tagline: "An arcade runner for iPhone where every pixel is a keyboard character. Made entirely on my own.",
+    tagline: "An iPhone action game made entirely of text. Every pixel is a character.",
     briefLabel: "The Starting Point",
     brief:
-      "After Mole on a Roll, I wanted to push a single idea as far as it could go: a whole game built from nothing but keyboard characters. No images, just text, in the spirit of the old computers I grew up with.",
+      "When I was nine, I sat at a Commodore 64 and made ASCII art: pictures drawn out of text characters. ASCII RUN turns that into a game. Everything on screen is a character: the hero, the levels, the boss and the ending.",
     idea:
-      "An old computer has started to wipe its own drive. Inside lives a world built entirely from keyboard characters: canyons of slashes, caves of hash signs, rivers of tildes. As the data goes dark, the machine's dying CPU speaks with a single order: run. Eight sectors, from corrupt text files and photos to spreadsheets, documents and music files, end in a showdown with the Worm, a virus shaped like a giant serpent of stolen bytes.",
+      "An old computer is wiping its own drive. Inside, a world made entirely of characters is disappearing. A small explorer in a hat runs, jumps and throws through seven files, from TXT and JPG to MP3 and EXE, recovering one lost command in each. The machine's CPU, its last working part, guides the way in a calm, dry voice. The finale is THE WORM, a serpent of stolen bytes. The ending is the machine starting up again: > RUN.",
     execution:
-      "Every frame is drawn in characters, from the small explorer in a hat to the snakes and bugs that shatter into letters when hit. Two buttons: jump and throw. I designed the sectors, the pacing and the boss fight, and set the direction for the look and sound: a dry 80s speech-synth voice for the machine and a chiptune soundtrack, both synthesized in code. The game was vibe coded with Claude Code, wrapped for iOS with haptic feedback, and released on the App Store.",
+      "I directed the look, the story and the sound. Claude Code wrote the code. The rules were strict, so it reads as designed and not as a terminal toy: characters never tilt or float, everything sits at one glyph scale, bold white on black, and one signature idea per stage. The score is one original chiptune theme that speeds up as the game goes on, and the CPU narrator is synthesized. I tested every build on an iPhone and fed back what automation could not catch: timing, readability on a small screen and audio. 120 versions later, it became my second game on the App Store.",
     link: { label: "Get it on the App Store", url: "https://apps.apple.com/app/ascii-run-last-byte/id6842641899" },
-    results: "Live on the App Store · Free, no ads · Designed and built by one person",
-    role: "Concept, Game Design, Art Direction & Code",
+    results: "Live on the App Store · 120 versions to release · Free, no ads, no data collected",
+    role: "Game Design, Art Direction & Story",
     year: "2026",
     credits: [
+      { label: "Code", value: "Claude Code" },
       { label: "Platform", value: "iPhone · Fully offline" },
-      { label: "Sectors", value: "TXT · JPG · XLS · DOC · PPT · MP3 · EXE · The Worm" },
-      { label: "Built with", value: "ASCII art · Chiptune · Speech synth · Vibe coding · Claude Code · iOS" },
+      { label: "Stages", value: "TXT · DOC · XLS · JPG · PPT · MP3 · EXE · The Worm" },
+      { label: "Built with", value: "Glyph rendering · Chiptune · Speech synth · iOS" },
     ],
     media: [
       { type: "vimeo", src: "https://player.vimeo.com/video/1255197101?h=c8f2ff057f&badge=0&autopause=0&player_id=0&app_id=58479", title: "ASCII RUN: Last Byte" },
