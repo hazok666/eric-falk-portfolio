@@ -3,6 +3,7 @@ import { Link, useParams, useNavigate } from "react-router-dom";
 import Nav from "../components/Nav";
 import Lightbox from "../components/Lightbox";
 import VimeoEmbed from "../components/VimeoEmbed";
+import appStoreIcon from "@/imports/app_store_icon.webp";
 import { cases } from "../data/cases";
 
 export default function CasePage() {
@@ -235,18 +236,29 @@ export default function CasePage() {
 
         {/* Call to action, e.g. App Store */}
         {current.link && (
-          <div className="reveal mb-10" style={revealStyle(0.19)}>
+          <div className="reveal mb-10 flex justify-end items-center gap-2.5 md:gap-4" style={revealStyle(0.19)}>
             <a
               href={current.link.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-4 border border-[#c9a96e]/40 hover:border-[#c9a96e] hover:bg-[#c9a96e]/10 whitespace-nowrap px-7 py-5 md:px-10 md:py-6 text-[#c9a96e] text-[11px] md:text-[13px] tracking-[0.22em] md:tracking-[0.3em] uppercase font-sans transition-colors duration-300"
+              className="group inline-flex items-center gap-4 border border-[#c9a96e]/40 hover:border-[#c9a96e] hover:bg-[#c9a96e]/10 whitespace-nowrap px-5 py-4 md:px-10 md:py-6 text-[#c9a96e] text-[10px] md:text-[13px] tracking-[0.16em] md:tracking-[0.3em] uppercase font-sans transition-colors duration-300"
             >
               {current.link.label}
-              <svg width="26" height="10" viewBox="0 0 20 8" fill="none" className="transition-transform duration-300 group-hover:translate-x-1">
+              <svg width="26" height="10" viewBox="0 0 20 8" fill="none" className="hidden min-[400px]:block md:block transition-transform duration-300 group-hover:translate-x-1">
                 <path d="M0 4H18M15 1L19 4L15 7" stroke="#c9a96e" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </a>
+            {current.link.url.includes("apps.apple.com") && (
+              <a
+                href={current.link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open in the App Store"
+                className="shrink-0 block w-[49px] h-[49px] md:w-[70px] md:h-[70px] transition-opacity duration-300 hover:opacity-80"
+              >
+                <img src={appStoreIcon} alt="App Store" className="block h-full w-full" />
+              </a>
+            )}
           </div>
         )}
 
