@@ -170,6 +170,21 @@ export default function Home() {
           />
         </div>
 
+        {/* ── Divider: work cases above, personal projects below ── */}
+        <div className="py-24 md:py-36 flex flex-col items-center text-center">
+          <div className="w-px h-12 md:h-16 bg-[#f0ede6]/15 mb-10" />
+          <h2
+            className="text-[#f0ede6] leading-none"
+            style={{
+              fontFamily: "'Fraunces', serif",
+              fontSize: "clamp(1.8rem, 4vw, 3.4rem)",
+              fontWeight: 300,
+            }}
+          >
+            Personal projects
+          </h2>
+        </div>
+
         {/* Row 7 – full width */}
         <div className="mb-2">
           <CaseCard
