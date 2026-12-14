@@ -361,7 +361,7 @@ export const cases: Case[] = [
       { label: "Built with", value: "Generative AI · Pixel art · Chiptune · Vibe coding · HTML5 · iOS" },
     ],
     media: [
-      { type: "vimeo", src: "https://player.vimeo.com/video/1244873256?h=d54bf4929a&badge=0&autopause=0&player_id=0&app_id=58479", title: "Mole on a Roll" },
+      { type: "vimeo", src: "https://player.vimeo.com/video/1255169625?h=cea1b43949&badge=0&autopause=0&player_id=0&app_id=58479", title: "Mole on a Roll" },
       { type: "image", src: moleStreets, layout: "story", caption: "Streets" },
       { type: "image", src: moleZoo, layout: "story", caption: "Bronx Zoo" },
       { type: "image", src: moleGraveyard, layout: "story", caption: "Graveyard" },
