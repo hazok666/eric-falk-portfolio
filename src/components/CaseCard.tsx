@@ -8,6 +8,7 @@ interface CaseCardProps {
   tagline: string;
   image: string | unknown;
   imagePosition?: string;
+  coverFit?: "width";
   className?: string;
   style?: React.CSSProperties;
 }
@@ -20,6 +21,7 @@ export default function CaseCard({
   tagline,
   image,
   imagePosition = "center",
+  coverFit,
   className = "",
   style,
 }: CaseCardProps) {
@@ -34,7 +36,7 @@ export default function CaseCard({
         <img
           src={image as string}
           alt={title}
-          className="w-full h-full object-cover opacity-60 group-hover:opacity-40 group-hover:scale-[1.04] transition-all duration-[800ms] ease-out"
+          className={`${coverFit === "width" ? "w-full h-auto" : "w-full h-full object-cover"} opacity-60 group-hover:opacity-40 group-hover:scale-[1.04] transition-all duration-[800ms] ease-out`}
           style={{ objectPosition: imagePosition }}
           loading="lazy"
         />

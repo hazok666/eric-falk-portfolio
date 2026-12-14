@@ -66,12 +66,12 @@ export default function CasePage() {
         <div
           ref={heroImgRef}
           className="absolute will-change-transform"
-          style={{ inset: "-15% 0" }}
+          style={{ inset: current.coverFit === "width" ? "0" : "-15% 0" }}
         >
           <img
             src={current.image as string}
             alt={current.title}
-            className="w-full h-full object-cover opacity-55"
+            className={`${current.coverFit === "width" ? "w-full h-auto" : "w-full h-full object-cover"} opacity-55`}
             style={{ objectPosition: current.imagePosition ?? "center" }}
           />
         </div>

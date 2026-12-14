@@ -84,6 +84,8 @@ export interface Case {
   media?: Media[];
   image: string | unknown;
   imagePosition?: string;
+  /** "width": show the cover at full width from the top edge (never crop the sides), e.g. a wide logo */
+  coverFit?: "width";
 }
 
 export const cases: Case[] = [
@@ -407,6 +409,7 @@ export const cases: Case[] = [
       { type: "image", src: asciiWorm, layout: "story", caption: "The Worm" },
     ],
     image: asciiCover,
-    imagePosition: "center",
+    imagePosition: "center top",
+    coverFit: "width",
   },
 ];
