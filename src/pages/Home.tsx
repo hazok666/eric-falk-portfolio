@@ -101,6 +101,8 @@ export default function Home() {
 
       {/* ── Cases Grid ── */}
       <section className="px-4 md:px-6 pb-24 md:pb-32">
+        <SectionHeading>Selected work</SectionHeading>
+
         {/* Row 1 – full width */}
         <div className="mb-2">
           <CaseCard
@@ -171,19 +173,7 @@ export default function Home() {
         </div>
 
         {/* ── Divider: work cases above, personal projects below ── */}
-        <div className="py-24 md:py-36 flex flex-col items-center text-center">
-          <div className="w-px h-12 md:h-16 bg-[#f0ede6]/15 mb-10" />
-          <h2
-            className="text-[#f0ede6] leading-none"
-            style={{
-              fontFamily: "'Fraunces', serif",
-              fontSize: "clamp(1.8rem, 4vw, 3.4rem)",
-              fontWeight: 300,
-            }}
-          >
-            Personal projects
-          </h2>
-        </div>
+        <SectionHeading>Personal projects</SectionHeading>
 
         {/* Row 7 – full width */}
         <div className="mb-2">
@@ -233,6 +223,25 @@ export default function Home() {
           © {new Date().getFullYear()}
         </span>
       </footer>
+    </div>
+  );
+}
+
+/** Section label with equal space above and below; the hairline sits inside the top space. */
+function SectionHeading({ children }: { children: React.ReactNode }) {
+  return (
+    <div className="relative py-24 md:py-32 flex flex-col items-center text-center">
+      <div className="absolute left-1/2 top-7 md:top-10 w-px h-10 md:h-12 bg-[#f0ede6]/15" />
+      <h2
+        className="text-[#f0ede6] leading-none"
+        style={{
+          fontFamily: "'Fraunces', serif",
+          fontSize: "clamp(1.8rem, 4vw, 3.4rem)",
+          fontWeight: 300,
+        }}
+      >
+        {children}
+      </h2>
     </div>
   );
 }
