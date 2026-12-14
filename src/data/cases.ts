@@ -35,6 +35,12 @@ import moleZoo from "@/imports/Mole_02_zoo.webp";
 import moleGraveyard from "@/imports/Mole_03_graveyard.webp";
 import moleRooftops from "@/imports/Mole_04_rooftops.webp";
 
+import asciiCover from "@/imports/Ascii_cover.webp";
+import asciiTxt from "@/imports/Ascii_01_txt.webp";
+import asciiJpg from "@/imports/Ascii_02_jpg.webp";
+import asciiMp3 from "@/imports/Ascii_03_mp3.webp";
+import asciiWorm from "@/imports/Ascii_04_worm.webp";
+
 export interface Credit {
   label: string;
   value: string;
@@ -369,5 +375,37 @@ export const cases: Case[] = [
     ],
     image: moleCover,
     imagePosition: "center 35%",
+  },
+  {
+    id: "ascii-run",
+    category: "iPhone Game",
+    client: "Personal project",
+    title: "ASCII RUN: Last Byte",
+    tagline: "An arcade runner for iPhone where every pixel is a keyboard character. Made entirely on my own.",
+    briefLabel: "The Starting Point",
+    brief:
+      "After Mole on a Roll, I wanted to push a single idea as far as it could go: a whole game built from nothing but keyboard characters. No images, just text, in the spirit of the old computers I grew up with.",
+    idea:
+      "An old computer has started to wipe its own drive. Inside lives a world built entirely from keyboard characters: canyons of slashes, caves of hash signs, rivers of tildes. As the data goes dark, the machine's dying CPU speaks with a single order: run. Eight sectors, from corrupt text files and photos to spreadsheets, documents and music files, end in a showdown with the Worm, a virus shaped like a giant serpent of stolen bytes.",
+    execution:
+      "Every frame is drawn in characters, from the small explorer in a hat to the snakes and bugs that shatter into letters when hit. Two buttons: jump and throw. I designed the sectors, the pacing and the boss fight, and set the direction for the look and sound: a dry 80s speech-synth voice for the machine and a chiptune soundtrack, both synthesized in code. The game was vibe coded with Claude Code, wrapped for iOS with haptic feedback, and released on the App Store.",
+    link: { label: "Get it on the App Store", url: "https://apps.apple.com/app/ascii-run-last-byte/id6842641899" },
+    results: "Live on the App Store · Free, no ads · Designed and built by one person",
+    role: "Concept, Game Design, Art Direction & Code",
+    year: "2026",
+    credits: [
+      { label: "Platform", value: "iPhone · Fully offline" },
+      { label: "Sectors", value: "TXT · JPG · XLS · DOC · PPT · MP3 · EXE · The Worm" },
+      { label: "Built with", value: "ASCII art · Chiptune · Speech synth · Vibe coding · Claude Code · iOS" },
+    ],
+    media: [
+      { type: "vimeo", src: "https://player.vimeo.com/video/1255197101?h=c8f2ff057f&badge=0&autopause=0&player_id=0&app_id=58479", title: "ASCII RUN: Last Byte" },
+      { type: "image", src: asciiTxt, layout: "story", caption: "TXT" },
+      { type: "image", src: asciiJpg, layout: "story", caption: "JPG" },
+      { type: "image", src: asciiMp3, layout: "story", caption: "MP3" },
+      { type: "image", src: asciiWorm, layout: "story", caption: "The Worm" },
+    ],
+    image: asciiCover,
+    imagePosition: "center",
   },
 ];
