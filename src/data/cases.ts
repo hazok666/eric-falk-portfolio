@@ -386,11 +386,11 @@ export const cases: Case[] = [
     tagline: "An iPhone action game made entirely of text. Every pixel is a character.",
     briefLabel: "The Starting Point",
     brief:
-      "When I was nine, I sat at a Commodore 64 and made ASCII art: pictures drawn out of text characters. ASCII RUN turns that into a game. Everything on screen is a character: the hero, the levels, the boss and the ending.",
+      "When I was nine, I sat at a Commodore 64 and made ASCII art: pictures drawn out of text characters. ASCII RUN turns that into a game. Everything on screen is a character: the hero, the levels, the boss and the ending. It was a passion project, made in the evenings because it was fun and a creative challenge.",
     idea:
       "An old computer is wiping its own drive. Inside, a world made entirely of characters is disappearing. A small explorer in a hat runs, jumps and throws through seven files, from TXT and JPG to MP3 and EXE, recovering one lost command in each. The machine's CPU, its last working part, guides the way in a calm, dry voice. The finale is THE WORM, a serpent of stolen bytes. The ending is the machine starting up again: > RUN.",
     execution:
-      "I directed the look, the story and the sound. Claude Code wrote the code. The rules were strict, so it reads as designed and not as a terminal toy: characters never tilt or float, everything sits at one glyph scale, bold white on black, and one signature idea per stage. The score is one original chiptune theme that speeds up as the game goes on, and the CPU narrator is synthesized. I tested every build on an iPhone and fed back what automation could not catch: timing, readability on a small screen and audio. 120 versions later, it became my second game on the App Store.",
+      "I directed the look, the story and the sound, and made the character art myself, drawn by hand or traced from illustrations. Claude Code wrote the code. The rules were strict, so it reads as designed and not as a terminal toy: characters never tilt or float, everything sits at one glyph scale, bold white on black, and one signature idea per stage. The score is one original chiptune theme that speeds up as the game goes on, and the CPU narrator is synthesized. I tested every build on an iPhone and fed back what automation could not catch: timing, readability on a small screen and audio. What I learned shipping Mole on a Roll made the road to release faster. 120 versions later, it became my second game on the App Store.",
     link: { label: "Get it on the App Store", url: "https://apps.apple.com/app/ascii-run-last-byte/id6842641899" },
     results: "Live on the App Store · 120 versions to release · Free, no ads, no data collected",
     role: "Game Design, Art Direction & Story",
